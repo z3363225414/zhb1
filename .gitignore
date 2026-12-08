@@ -1,0 +1,20 @@
+﻿models
+__pycache__/
+.superpowers/
+*/out/frames/
+*/out/sheet/
+*/out/stills/
+*/out/qa*.jpg
+*/data/*.wav
+# 姣忓彞鏃佺櫧锛團LAC锛夐殢浠撳簱鎻愪氦锛圗P02 璧凤級锛岃 tools/tts.py
+*/data/tts/
+!ep13-modpacks/data/tts/
+ep13-modpacks/data/tts/*.wav
+# 鍒嗘娓叉煋鐨勪腑闂寸粨鏋滐紙tools/render_parts.sh锛汣OMMIT=1 鏃舵墠寮哄埗鎻愪氦锛?
+*/out/parts/
+ep09-rpgcraft-preview-*.mp4
+EP09-棰勮-*.mp4
+ep09-rpgcraft/out/preview-*.mp4
+*/out/contact-sheet.jpg
+*/assets/audio/mix.mp3
+
