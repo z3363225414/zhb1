@@ -1,0 +1,141 @@
+[
+ {
+  "t": 0.2,
+  "sfx": "score",
+  "scene": "mp_open_3d",
+  "name": "bloom"
+ },
+ {
+  "t": 1.2,
+  "sfx": "swell",
+  "scene": "mp_open_3d"
+ },
+ {
+  "t": 26.408,
+  "sfx": "whoosh",
+  "scene": "mp_rlcraft_2d"
+ },
+ {
+  "t": 26.628,
+  "sfx": "score",
+  "scene": "mp_rlcraft_2d",
+  "name": "beyond"
+ },
+ {
+  "t": 26.928,
+  "sfx": "ding",
+  "scene": "mp_rlcraft_2d"
+ },
+ {
+  "t": 54.151,
+  "sfx": "whoosh",
+  "scene": "mp_gtnh_3d"
+ },
+ {
+  "t": 54.371,
+  "sfx": "score",
+  "scene": "mp_gtnh_3d",
+  "name": "chain"
+ },
+ {
+  "t": 54.671,
+  "sfx": "equip",
+  "scene": "mp_gtnh_3d"
+ },
+ {
+  "t": 75.563,
+  "sfx": "whoosh",
+  "scene": "mp_gtnh_2d"
+ },
+ {
+  "t": 75.783,
+  "sfx": "score",
+  "scene": "mp_gtnh_2d",
+  "name": "question"
+ },
+ {
+  "t": 76.083,
+  "sfx": "ding",
+  "scene": "mp_gtnh_2d"
+ },
+ {
+  "t": 95.707,
+  "sfx": "whoosh",
+  "scene": "mp_sky_3d"
+ },
+ {
+  "t": 95.927,
+  "sfx": "score",
+  "scene": "mp_sky_3d",
+  "name": "beyond"
+ },
+ {
+  "t": 96.227,
+  "sfx": "equip",
+  "scene": "mp_sky_3d"
+ },
+ {
+  "t": 116.554,
+  "sfx": "whoosh",
+  "scene": "mp_sky_2d"
+ },
+ {
+  "t": 116.774,
+  "sfx": "score",
+  "scene": "mp_sky_2d",
+  "name": "chain"
+ },
+ {
+  "t": 117.074,
+  "sfx": "ding",
+  "scene": "mp_sky_2d"
+ },
+ {
+  "t": 138.436,
+  "sfx": "whoosh",
+  "scene": "mp_atm_3d"
+ },
+ {
+  "t": 138.656,
+  "sfx": "score",
+  "scene": "mp_atm_3d",
+  "name": "peak"
+ },
+ {
+  "t": 138.956,
+  "sfx": "braam",
+  "scene": "mp_atm_3d"
+ },
+ {
+  "t": 160.48,
+  "sfx": "whoosh",
+  "scene": "mp_atm_2d"
+ },
+ {
+  "t": 160.7,
+  "sfx": "score",
+  "scene": "mp_atm_2d",
+  "name": "chain"
+ },
+ {
+  "t": 161.0,
+  "sfx": "ding",
+  "scene": "mp_atm_2d"
+ },
+ {
+  "t": 179.506,
+  "sfx": "whoosh",
+  "scene": "mp_ending_3d"
+ },
+ {
+  "t": 179.726,
+  "sfx": "score",
+  "scene": "mp_ending_3d",
+  "name": "outro"
+ },
+ {
+  "t": 179.926,
+  "sfx": "swell",
+  "scene": "mp_ending_3d"
+ }
+]
